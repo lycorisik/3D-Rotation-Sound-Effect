@@ -9,7 +9,7 @@
     "面板按钮/滑块即时反馈，状态改由后台线程拉取：点「关」不再等约 1 秒、点「直通」不再等约 3 秒"
   ],
   "installer": {
-    "url": "download/Setup-1.0.6.exe",
+    "url": "https://github.com/lycorisik/3D-Rotation-Sound-Effect/releases/download/v1.0.6/3D.Rotation.Sound.Effect-1.0.6.exe",
     "size": 29486108,
     "sha256": "4ca18e1dfc81320ac5f6598566b8adb351820a7e483791810e6e6226fd710ccd"
   }
