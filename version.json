@@ -1,16 +1,16 @@
 {
-  "version": "1.0.6",
-  "published": "2026-12-31",
+  "version": "1.0.7",
+  "published": "2027-01-01",
   "notes": [
-    "控制面板更宽、字号更大、整体左移；左侧状态/日志与右侧完整控制面板并排更舒展",
-    "「设置」窗口改为与主界面同位置同大小（边框对齐）",
-    "修复面板设置偶尔没保存/被重置：面板改动立刻写入 rt_settings.json，退出时再保存；重启后按最后的设置恢复",
-    "修复来回拉「超重低音」或连点「低频管理」时的滋滋声：EQ 与低频支路切换改为 0.10 秒平滑渐变",
-    "面板按钮/滑块即时反馈，状态改由后台线程拉取：点「关」不再等约 1 秒、点「直通」不再等约 3 秒"
+    "修复从后台托盘恢复窗口时瞬间白屏：窗口先隐藏、画好深色界面再显示",
+    "新增「自动跟随系统默认输出」：Windows 输出切到耳机 / 外放 / 蓝牙时，软件自动把播放设备切过去（默认开启，主界面或设置里可关）",
+    "设置里「酷狗输出要切到的虚拟声卡」只列 VB-Audio Virtual Cable 并加说明（之前误选成 Speaker 会让酷狗绕过音效直接外放）",
+    "改了播放/抓音设备后自动重启引擎并保持酷狗路由，不用退出重开；启动约 2 秒（之前 7~8 秒）",
+    "支持 44.1 kHz / 单声道音频端点降级重采样（蓝牙耳机等，未在蓝牙设备上实测）"
   ],
   "installer": {
-    "url": "https://github.com/lycorisik/3D-Rotation-Sound-Effect/releases/download/v1.0.6/3D.Rotation.Sound.Effect-1.0.6.exe",
-    "size": 29486108,
-    "sha256": "4ca18e1dfc81320ac5f6598566b8adb351820a7e483791810e6e6226fd710ccd"
+    "url": "https://github.com/lycorisik/3D-Rotation-Sound-Effect/releases/download/v1.0.7/3D.Rotation.Sound.Effect-1.0.7.exe",
+    "size": 29486166,
+    "sha256": "7e5d6935ba21aa0c7b9c17fbeeae4b5e706d697b8a981858ddcb1cbde471d2ac"
   }
 }
