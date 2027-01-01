@@ -9,7 +9,7 @@
     "支持 44.1 kHz / 单声道端点降级重采样（蓝牙耳机等；未在蓝牙设备上实测）"
   ],
   "installer": {
-    "url": "https://3d-rotation-sound-effect.oss-cn-beijing.aliyuncs.com/3D.Rotation.Sound.Effect-1.0.7.exe",
+    "url": "https://github.com/lycorisik/3D-Rotation-Sound-Effect/releases/download/v1.0.7/3D.Rotation.Sound.Effect-1.0.7.exe",
     "size": 29486166,
     "sha256": "7e5d6935ba21aa0c7b9c17fbeeae4b5e706d697b8a981858ddcb1cbde471d2ac"
   },
